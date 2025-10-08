@@ -3,7 +3,6 @@ import sys
 def get_book_text(filepath):
     with open(filepath) as f:
         file_contents = f.read()
-    #print(file_contents)
     return file_contents
 
 def main():
@@ -19,7 +18,6 @@ def main():
     print(f"Found {num_words} total words")
     print("--------- Character Count -------")
     sorted_chars = sort_chars(chars)
-    #print(f"{sorted_chars}")
     for item in sorted_chars:
         print(f"{item["char"]}: {item["num"]}")
 
